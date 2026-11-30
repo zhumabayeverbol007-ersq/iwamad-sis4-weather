@@ -10,6 +10,7 @@ import {
 } from 'react-native';
 import { router } from 'expo-router';
 import { useTheme, type Theme } from '../src/theme';
+import { RecentList } from '../src/components/RecentList';
 
 export default function SearchScreen() {
   const theme = useTheme();
@@ -61,6 +62,7 @@ export default function SearchScreen() {
         </Pressable>
       </View>
       {error !== '' && <Text style={styles.error}>{error}</Text>}
+      <RecentList />
     </KeyboardAvoidingView>
   );
 }
