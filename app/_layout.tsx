@@ -22,6 +22,7 @@ export default function RootLayout() {
           }}
         >
           <Stack.Screen name="index" options={{ title: 'Weather' }} />
+          <Stack.Screen name="weather/[city]" options={{ headerBackTitle: 'Search' }} />
           <Stack.Screen name="+not-found" options={{ title: 'Not found' }} />
         </Stack>
         <StatusBar style={theme.dark ? 'light' : 'dark'} />
