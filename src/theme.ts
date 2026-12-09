@@ -23,7 +23,7 @@ export type Theme = {
 
 
 const fontFamily: string =
-  Platform.OS === 'ios' ? 'System' : Platform.OS === 'android' ? 'sans-serif' : 'system-ui';
+  Platform.OS === 'ios' ? 'Georgia' : 'serif';
 
 const fontSize = {
   small: 14,
